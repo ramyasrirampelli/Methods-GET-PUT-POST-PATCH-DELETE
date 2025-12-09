@@ -1,0 +1,189 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //Reverse String
+      function reverseString(str1) {
+        var str2 = "";
+        for (var i = str1.length - 1; i >= 0; i--) {
+          str2 += str1.charAt(i);
+        }
+        return str2;
+      }
+      console.log(reverseString("Ramya"));
+
+      //Palindrome
+      function isPalindrome(str1) {
+        str1 = str1.toLowerCase;
+        var left = 0;
+        var right = str1.length - 1;
+        var flag = true;
+        while (left < right) {
+          if (str1.charAt(left) != str1.charAt(right)) {
+            return "Not a Palindrome";
+          }
+          left++;
+          right--;
+        }
+        return "palindrome";
+      }
+      console.log(isPalindrome("Madam"));
+
+      //Maximum Occurence
+      function maxOccurence(str) {
+        var arr = str.split("");
+        var occurence = 0;
+        var ch = "";
+        for (var i = 0; i < arr.length; i++) {
+          if (arr[i] == false) {
+            continue;
+          }
+          var count = 1;
+          for (var j = i + 1; j < arr.length; j++) {
+            if (arr[i] == arr[j]) {
+              count++;
+              arr[j] = false;
+            }
+          }
+          if (count > occurence) {
+            occurence = count;
+            ch = str.charAt(i);
+          }
+        }
+        return `Maximum Occurence is ${ch}`;
+      }
+      console.log(maxOccurence("HELLO"));
+
+      //Remove Duplicates
+      function removeDuplicates(arr) {
+        var arr1 = [];
+        for (var i = 0; i < arr.length; i++) {
+          if (arr1.includes(arr[i])) {
+            continue;
+          }
+          arr1.push(arr[i]);
+        }
+        return arr1;
+      }
+      console.log(removeDuplicates([1, 3, 2, 4, 2, 3, 5]));
+
+      //Second Largest
+      function secondLargest(arr) {
+        var max = -1;
+        var secondMax = -1;
+        for (var i = 0; i < arr.length; i++) {
+          if (arr[i] > max) {
+            secondMax = max;
+            max = arr[i];
+          } else if (arr[i] > secondMax && arr[i] != max) {
+            secondMax = arr[i];
+          }
+        }
+        return secondMax;
+      }
+
+      console.log(secondLargest([12, 65, 22, 40, 10, 6]));
+
+      //FizzBuzz
+      function fizzbuzz(num) {
+        if (num % 3 == 0 && num % 5 == 0) {
+          return "FIZZBUZZ";
+        } else if (num % 3 == 0) {
+          return "FIZZ";
+        } else if (num % 5 == 0) {
+          return "BUZZ";
+        } else {
+          return "Not a Fizz Buzz number";
+        }
+      }
+      console.log(fizzbuzz(15));
+
+      //Anagram
+      function isAnagram(str1, str2) {
+        if (str1.length != str2.length) return "Not an anagram";
+        var arr1 = str1.split("");
+        var arr2 = str2.split("");
+        arr1 = arr1.sort();
+        arr2 = arr2.sort();
+        for (var i = 0; i < arr1.length; i++) {
+          if (arr1[i] != arr2[i]) {
+            return "Not an anagram";
+          }
+        }
+        return "Anagram";
+      }
+      console.log(isAnagram("earth", "heart"));
+      //Occurence
+      function occurence(arr) {
+        for (var i = 0; i < arr.length; i++) {
+          if (arr[i] == false) {
+            continue;
+          }
+          var count = 1;
+          for (var j = i + 1; j < arr.length; j++) {
+            if (arr[i] == arr[j]) {
+              count++;
+              arr[j] = false;
+            }
+          }
+          console.log(arr[i] + " -> " + count);
+        }
+      }
+      occurence([1, 3, 2, 4, 2, 3]);
+
+      //Nested Array
+      function printNestedArrayElements(arr){
+        var str="";
+        for(var i=0;i<arr.length;i++){
+            for(var j=0;j<arr[i].length;j++){
+                str+=arr[i][j]+" ";
+            }
+        }
+        console.log(str);
+        
+      }
+      printNestedArrayElements([[1,4],[2,3],[6,8]]);
+
+      //Debounce
+      let timer;
+      function debounce(){
+        clearTimeout(timer);
+        timer=setTimeout(()=>{
+          console.log("Function executed");
+        },1000)
+        
+      }
+
+      debounce();
+      debounce();
+      setTimeout(()=>{
+        debounce();
+      },1500)
+      
+      //Throttle
+      // var allow = true;
+      // function throttle() {
+      //   if (allow) {
+      //     console.log("Function running perfectly");
+      //     allow = false;
+
+      //     setTimeout(() => {
+      //       allow = true;
+      //     }, 2000);
+      //   } else {
+      //     console.log("Called frequently");
+      //   }
+      // }
+      // throttle();
+      // throttle();
+      // setTimeout(() => {
+      //   throttle();
+      // }, 3000);
+    </script>
+  </body>
+</html> -->
