@@ -16,19 +16,19 @@
         text-align: center;
       }
 
-      div>h1{
-        color:rgb(219, 82, 28);
-        font-size: 2.2rem;
+      div>h4{
+        color:rgb(141, 13, 64);
+        font-size: 1.3rem;
       }
 
       div>p{
         color:rgb(13, 130, 124);
-        font-size: 1.3rem;
-
+        font-size: 1.2rem;
       }
       .container > div > img {
         width: 100px;
       }
+
     </style>
   </head>
   <body>
@@ -52,9 +52,10 @@
         data.forEach((obj) => {
           let child = document.createElement("div");
           child.innerHTML = `
-    <h1>ID : ${obj.id}</h1>
-    <p>Title : ${obj.title}</p>
+    <p><b>Category :</b> ${obj.category}</p>
     <img src=${obj.image}>
+    <h4><b>${obj.title}</b></h4>
+    <p><b>Price :${obj.price}</b></p>
     `;
           div.appendChild(child);
         });
